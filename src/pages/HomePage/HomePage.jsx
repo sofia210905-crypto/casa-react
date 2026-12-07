@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom';
-import Button from '../../components/Button/Button.jsx';
+import PromoCard from '../../components/PromoCard/PromoCard.jsx';
+import ColorCard from '../../components/ColorCard/ColorCard.jsx';
+import StepCard from '../../components/StepCard/StepCard.jsx';
 import styles from './HomePage.module.css';
 
 const STEPS = [
@@ -14,10 +16,7 @@ export default function HomePage() {
       <p className={styles.eyebrow}>Создано с вниманием</p>
 
       <section className={styles.hero}>
-        <article className={styles.promo}>
-          <span className={styles.promoNumber}>01</span>
-          <h2 className={styles.promoCaption}>Создавайте</h2>
-        </article>
+        <PromoCard number="01" caption="Создавайте" />
 
         <div>
           <h1 className={styles.title}>
@@ -25,34 +24,21 @@ export default function HomePage() {
             <br />
             Ближе к важному.
           </h1>
-
-          <p className={styles.description}>
+          <p className={styles.text}>
             Исследуйте возможности, находите вдохновение и выбирайте то, что подходит именно вам.
           </p>
 
           <div className={styles.actions}>
-            <Button as={Link} to="/ideas" variant="sage" className={styles.moreButton}>
-              Подробнее
-            </Button>
-
-            <div className={styles.colors}>
-              <div className={styles.colorCard}>
-                <span className={`${styles.swatch} ${styles.sage}`} />
-              </div>
-              <div className={styles.colorCard}>
-                <span className={`${styles.swatch} ${styles.brown}`} />
-              </div>
-            </div>
+            <Link to="/ideas" className={styles.button}>Подробнее</Link>
+            <ColorCard color="var(--sage)" />
+            <ColorCard color="var(--brown)" />
           </div>
         </div>
       </section>
 
       <ol className={styles.steps}>
         {STEPS.map((step) => (
-          <li key={step.number} className={styles.step}>
-            <span className={styles.stepNumber}>{step.number}</span>
-            <h3 className={styles.stepTitle}>{step.title}</h3>
-          </li>
+          <StepCard key={step.number} number={step.number} title={step.title} />
         ))}
       </ol>
 

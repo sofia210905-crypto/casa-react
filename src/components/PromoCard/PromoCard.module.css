@@ -1,0 +1,21 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 402px;
+  padding: 10px 36px 106px;
+  background: var(--brown);
+  border-radius: 40px;
+  box-shadow: var(--shadow);
+  color: var(--white);
+}
+
+.number {
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.caption {
+  font-size: 20px;
+  text-transform: uppercase;
+}

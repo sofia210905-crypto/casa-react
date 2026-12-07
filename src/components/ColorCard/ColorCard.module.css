@@ -1,0 +1,17 @@
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 155px;
+  height: 104px;
+  background: var(--white);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  box-shadow: var(--shadow);
+}
