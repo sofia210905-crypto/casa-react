@@ -1,0 +1,31 @@
+/* Дизайн-токены, снятые с макета (вариант 14) */
+:root {
+  /* Цвета */
+  --color-bg: #f1eee9;          /* фон страницы */
+  --color-surface: #ffffff;     /* белые карточки */
+  --color-brown: #8b6a4e;       /* основной акцент */
+  --color-sage: #b5c5a7;        /* зелёный акцент */
+  --color-text: #2b261f;        /* заголовки */
+  --color-text-muted: #8c8279;  /* описание */
+  --color-text-soft: #8a8580;   /* подпись "вариант" */
+  --color-white: #ffffff;
+
+  /* Типографика */
+  --font-main: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+
+  /* Скругления */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 40px;
+
+  /* Тени */
+  --shadow-card: 0 3px 6px rgba(0, 0, 0, 0.16);
+  --shadow-button: 0 3px 5px rgba(0, 0, 0, 0.2);
+
+  /* Сетка */
+  --container-width: 1150px;
+  --container-padding: 24px;
+
+  --transition: 0.2s ease;
+}
