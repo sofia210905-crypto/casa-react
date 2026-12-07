@@ -57,4 +57,10 @@ src/
 
 ### Lighthouse
 
+| Performance | Accessibility | Best Practices | SEO |
+| ----------- | ------------- | -------------- | --- |
+| 100 | 92 | 100 | 91 |
+
+Метрики Lighthouse (режим Mobile, с замедлением сети и процессора): FCP 1,4 с, LCP 1,4 с, Total Blocking Time 0 мс, CLS 0, Speed Index 1,4 с.
+
 ![Lighthouse](docs/lighthouse.png)
